@@ -1,0 +1,8 @@
+@font-face {
+    font-family: "SweiSugarCJKtc-Regular";
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+    src: url("https://cdn.jsdelivr.net/gh/max32002/swei-sugar@1.061/WebFont/CJK%20TC/SweiSugarCJKtc-Regular.woff2") format("woff2"),
+         url("https://cdn.jsdelivr.net/gh/max32002/swei-sugar@1.061/WebFont/CJK%20TC/SweiSugarCJKtc-Regular.woff") format("woff");
+}
